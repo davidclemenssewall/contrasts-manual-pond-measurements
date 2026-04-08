@@ -1,0 +1,42 @@
+Name:,Event label,Region,Visit,Date,Site,Position_m,pond_depth_incl_lid,pond_depth_incl_lid_instrument,pond_lid_present,pond_lid_thickness,pond_lid_thickness_instrument,ice_draft,draft_instrument,melt_pond_freeboard,freeboard instrument,ice_thickness_incl_void,ice_thickness_incl_void_instrument,void_present,ice_thickness_excl_void,ice_thickness_excl_void_instrument,pond_salinity,pond_salinity_instrument,pond_temperature,pond_temperature_instrument,contact
+Short Name:,Event,,,Date,Site,,Melt pond depth,,,,,Draft,,Melt pond freeboard,,EsEs,,,EsEs,,sal,,temp,,
+Unit:,,,,,,,m,,boolean,m,,m,,m,,m,,boolean,m,,psu,,C,,
+,PS149_13-1,1,a,2025-07-10,transmittancePond,0,0.04,ruler,F,NA,NA,0.46,ice_gauge,0,ruler,0.42,ice_gauge,F,0.42,ice_gauge,NA,NA,NA,NA,David Clemens-Sewall
+,PS149_21-1,1,b,2025-07-27,eastDeformedPond,0,0.24,ruler,F,NA,NA,1.27,ice_gauge,0,ruler,1.03,ice_gauge,T,0.68,ice_cutting_tray,NA,NA,NA,NA,David Clemens-Sewall
+,PS149_21-1,1,b,2025-07-27,middleDeformedPond,0,0.24,ruler,F,NA,NA,1.24,ice_gauge,0,ruler,1,ice_gauge,T,0.55,ice_cutting_tray,NA,NA,NA,NA,David Clemens-Sewall
+,PS149_21-1,1,b,2025-07-27,westDeformedPond,0,0.3,ruler,F,NA,NA,1.09,ice_gauge,0,ruler,0.79,ice_gauge,T,0.55,ice_cutting_tray,NA,NA,NA,NA,David Clemens-Sewall
+,PS149_16-1,2,a,2025-07-16,neTransmittancePond,0,0.05,ruler,T,<0.005,ruler,0.91,ice_gauge,0,ruler,0.86,ice_gauge,F,0.86,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_16-1,2,a,2025-07-16,sTransmittancePond,0,0.055,ruler,T,<0.005,ruler,0.71,ice_gauge,0,ruler,0.65,ice_gauge,F,0.65,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_16-1,2,a,2025-07-16,cknTransmittancePond,0,0.05,ruler,F,NA,NA,0.67,ice_gauge,0,ruler,0.62,ice_gauge,F,0.62,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_25-1,2,b,2025-07-30,neTransmittancePond,0,0.29,ruler,F,NA,NA,0.69,ice_gauge,0,ruler,0.4,ice_gauge,F,0.4,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_25-1,2,b,2025-07-30,sTransmittancePond,0,0.21,ruler,F,NA,NA,0.53,ice_gauge,0,ruler,0.32,ice_gauge,F,0.32,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_25-1,2,b,2025-07-30,snTransmittancePond,0,0.14,ruler,F,NA,NA,NM,NM,NM,NM,NM,NM,NM,NM,NM,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_25-1,2,b,2025-07-30,cknTransmittancePond,0,0.25,ruler,F,NA,NA,0.55,ice_gauge,0,ruler,0.3,ice_gauge,F,0.3,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_36-1,2,c,2025-08-13,t3Pond,0,0.355,ruler,F,NA,NA,1.045,ice_gauge,0,ruler,0.69,ice_gauge,T,0.68,ice_cutting_tray,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_36-1,2,c,2025-08-14,meltHolePond,0,0.11,ruler,F,NA,NA,1.09,ice_gauge,0,ruler,0.98,ice_gauge,T,0.715,ice_cutting_tray,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_46-1,2,d,2025-08-23,t3Pond,0,0.45,ruler,T,0.025,ruler,0.68,ice_gauge,0,ruler,0.23,ice_gauge,F,0.23,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_18-1,3,a,2025-07-22,blueFishingPond,0,0.08,ruler,T,0.01,ruler,1.81,ice_gauge,0,ruler,1.73,ice_gauge,T,1.66,ice_cutting_tray,,,,,David Clemens-Sewall
+,PS149_18-1,3,a,2025-07-22,lightBlueFishingPond,0,0.095,ruler,T,0.008,ruler,1.865,ice_gauge,0,ruler,1.77,ice_gauge,T,1.49,ice_cutting_tray,,,,,David Clemens-Sewall
+,PS149_30-1,3,b,2025-08-05,sslPond,5,0.29,ruler,F,NA,NA,1.56,ice_gauge,0,ruler,1.27,ice_gauge,F,1.27,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_30-1,3,b,2025-08-05,sslPond,10A,0.26,ruler,F,NA,NA,1.57,ice_gauge,0,ruler,1.31,ice_gauge,F,1.31,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_30-1,3,b,2025-08-05,sslPond,10B,0.2,ruler,F,NA,NA,1.55,ice_gauge,0,ruler,1.35,ice_gauge,F,1.35,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_30-1,3,b,2025-08-05,sslPond,15A,0.17,ruler,F,NA,NA,1.53,ice_gauge,0,ruler,1.36,ice_gauge,F,1.36,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_30-1,3,b,2025-08-05,sslPond,15B,0.19,ruler,F,NA,NA,1.5,ice_gauge,0,ruler,1.31,ice_gauge,F,1.31,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_30-1,3,b,2025-08-05,sslPond,20A,0.12,ruler,F,NA,NA,1.53,ice_gauge,0,ruler,1.41,ice_gauge,F,1.41,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_30-1,3,b,2025-08-05,sslPond,20B,0.12,ruler,F,NA,NA,1.53,ice_gauge,0,ruler,1.41,ice_gauge,F,1.41,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_30-1,3,b,2025-08-05,sslPond,25A,0.22,ruler,F,NA,NA,1.54,ice_gauge,0,ruler,1.32,ice_gauge,F,1.32,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_30-1,3,b,2025-08-05,sslPond,25B,0.2,ruler,F,NA,NA,1.54,ice_gauge,0,ruler,1.34,ice_gauge,F,1.34,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_30-1,3,b,2025-08-05,sslPond,30A,0.23,ruler,F,NA,NA,1.54,ice_gauge,0,ruler,1.31,ice_gauge,F,1.31,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_30-1,3,b,2025-08-05,sslPond,30B,0.25,ruler,F,NA,NA,1.52,ice_gauge,0,ruler,1.27,ice_gauge,F,1.27,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_41-1,3,c,2025-08-17,sslPond,5,0.13,ruler,F,NA,NA,1.43,ice_gauge,0,ruler,1.3,ice_gauge,T,NM,NM,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_41-1,3,c,2025-08-17,sslPond,10A,0.06,ruler,F,NA,NA,1.43,ice_gauge,0,ruler,1.37,ice_gauge,T,NM,NM,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_41-1,3,c,2025-08-17,sslPond,10B,0.05,ruler,F,NA,NA,1.44,ice_gauge,0,ruler,1.39,ice_gauge,T,1.26,ice_cutting_tray,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_41-1,3,c,2025-08-17,sslPond,25A,0.06,ruler,F,NA,NA,1.39,ice_gauge,0,ruler,1.33,ice_gauge,T,NM,NM,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_41-1,3,c,2025-08-17,sslPond,25B,0.04,ruler,F,NA,NA,1.41,ice_gauge,0,ruler,1.37,ice_gauge,T,NM,NM,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_41-1,3,c,2025-08-17,sslPond,30A,0.12,ruler,F,NA,NA,1.42,ice_gauge,0,ruler,1.3,ice_gauge,F,1.3,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_41-1,3,c,2025-08-17,sslPond,30B,0.15,ruler,F,NA,NA,1.45,ice_gauge,0,ruler,1.3,ice_gauge,T,NM,NM,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_47-1,3,d,2025-08-27,sslPond,5,0.21,ruler,T,0.04,4,1.38,ice_gauge,0,ruler,1.17,ice_gauge,F,1.17,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_47-1,3,d,2025-08-27,sslPond,10A,0.12,ruler,T,NM,NM,1.34,ice_gauge,0,ruler,1.22,ice_gauge,F,1.22,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_47-1,3,d,2025-08-27,sslPond,10B,0.21,ruler,T,0.05,5,1.33,ice_gauge,0.02,ruler,1.14,ice_gauge,F,1.14,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_47-1,3,d,2025-08-27,sslPond,30A,0.16,ruler,T,0.06,6,1.39,ice_gauge,0,ruler,1.23,ice_gauge,F,1.23,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
+,PS149_47-1,3,d,2025-08-27,sslPond,30B,0.18,ruler,T,0.06,6,1.39,ice_gauge,0,ruler,1.21,ice_gauge,F,1.21,ice_gauge,NM,NM,NM,NM,David Clemens-Sewall
