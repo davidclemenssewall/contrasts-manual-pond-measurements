@@ -20,6 +20,7 @@ All ponds are named "RX_[descriptiveName]Pond". Where descriptive name is a desc
 ## Guidelines
 - More data is better. Even if you only have a single measurement from a pond it is worth adding since you never know who might need such a measurement.
 - 'NA' means that the relevant quantity does not exist (e.g., pond lid thickness when there was no lid). 'NM' means that the quantity was not measured. Most missing data should be 'NM'.
+- In the *_instrument columns, please list the instrument used for the measurement by using the 'Short name' from https://registry.o2a-data.de/items. Note that there are generic instruments there for rulers and ice thickness gauges.
 - Please check if there is already a row for a given region,date,pond before adding a new one (e.g., say you are adding salinity data to a pond someone else measured ice thickness in). If you find that you have measured a different value of a parameter (e.g., depth) at the same location as someone else, please contact them and me to sort out a best estimate (I don't plan to have a say in how the best estimate is chosen, but I would like to get an idea of how often this overlap is happening in case we should reconsider how we handle this).
 
 ## To Do's
